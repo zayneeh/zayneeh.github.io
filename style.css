@@ -58,7 +58,7 @@ nav a.active { color:var(--accent); font-weight:650; }
 .theme-toggle:hover { background:var(--surface); }
 .container { padding: 0 30px; }
 .content { max-width:1010px; margin:auto; }
-.header { display:grid; grid-template-columns: minmax(180px,230px) minmax(0,1fr); align-items:start; gap:clamp(30px,5vw,64px); padding:48px 0 28px; }
+.header { display:grid; grid-template-columns: minmax(220px,280px) minmax(0,1fr); align-items:center; gap:clamp(30px,5vw,64px); padding:48px 0 28px; }
 .greeting { font:italic 1.65rem/1.15 var(--font-display); color:var(--accent); margin:7px 0 7px; }
 .header h1 { font:400 clamp(2.8rem,5vw,4.3rem)/1.04 var(--font-display); letter-spacing:-.065em; color:var(--strong); margin:0 0 23px; }
 .intro { font-size:1.08rem; line-height:1.75; color:var(--text); max-width:39em; }
@@ -67,9 +67,11 @@ nav a.active { color:var(--accent); font-weight:650; }
 .social-links a { display:flex; align-items:center; gap:7px; font-size:.88rem; font-weight:600; text-underline-offset:4px; }
 .social-links a:hover { text-decoration:underline; }
 .social-links i { font-size:1rem; }
-.header-left { grid-column:1; grid-row:1; align-self:start; min-width:0; margin-top:18px; }
+.header-left { grid-column:1; grid-row:1; align-self:center; min-width:0; margin:0; position:relative; isolation:isolate; padding:0 13px 22px 0; }
+.header-left::before { content:""; position:absolute; z-index:-1; inset:22% 0 0 10%; background:#e7b0bd; border-radius:35px 50px 32px 38px; }
+:root[data-theme="dark"] .header-left::before { background:#6b344d; }
 
-.profile-pic { width:100%; height:auto; aspect-ratio: 4 / 5; object-fit:cover; object-position:50% 45%; display:block; background:var(--surface); border-radius:2px 28px 2px 2px; }
+.profile-pic { width:100%; height:auto; aspect-ratio: 1 / 1.04; object-fit:cover; object-position:center; display:block; background:var(--surface); border-radius:42px 42px 24px 24px; }
 
 .section { padding:43px 0; }
 h2 { font:400 var(--fs-heading)/1.18 var(--font-display); letter-spacing:-.045em; color:var(--accent); margin:0 0 28px; }
@@ -119,7 +121,7 @@ footer { padding:36px 30px; text-align:center; font-size:var(--fs-small); color:
 @media (max-width:900px) {
   .nav-inner { gap:14px; padding:0 22px; }
   nav ul { gap:20px; }
-  .header { gap:34px; padding:48px 0 44px; grid-template-columns:minmax(170px,220px) minmax(0,1fr); }
+  .header { gap:34px; padding:48px 0 44px; grid-template-columns:minmax(190px,240px) minmax(0,1fr); }
   .ticker { grid-template-columns:155px minmax(0,1fr); gap:23px; }
 }
 @media (max-width:650px) {
@@ -128,7 +130,7 @@ footer { padding:36px 30px; text-align:center; font-size:var(--fs-small); color:
   nav ul { gap:18px; }
   .container { padding:0 23px; }
   .header { display:flex; flex-direction:column; align-items:stretch; padding:27px 0 32px; gap:22px; }
-  .header-left { order:-1; width:min(67%,225px); margin:0 auto 0 0; align-self:flex-start; }
+  .header-left { order:-1; width:min(74%,250px); margin:0 auto 0 0; align-self:flex-start; }
   .header h1 { font-size:clamp(2.8rem,11vw,4.5rem); margin-bottom:18px; }
   .greeting { font-size:1.35rem; }
   .social-links { gap:9px 16px; margin-top:21px; }
@@ -152,11 +154,11 @@ footer { padding:36px 30px; text-align:center; font-size:var(--fs-small); color:
 
 
 
-/* Personal biography and a playful, scroll-driven project strip. */
-.about-section { display:grid; grid-template-columns:minmax(170px,230px) minmax(0,1fr); gap:clamp(25px,5vw,64px); padding:30px 0 38px; }
-.about-section h2 { margin:0; }
-.about-text { color:var(--soft); font-size:.99rem; }
-.about-text p+p { margin-top:13px; }
+/* Playful, scroll-driven project strip. */
+
+
+
+
 .projects-section { padding-top:36px; }
 .project-nav button { width:43px; height:42px; background:var(--surface); border-radius:52% 43% 48% 45%; font:400 1.4rem/1 var(--font-text); }
 .project-nav button:hover { background:var(--accent); color:var(--on-accent); }
@@ -225,8 +227,8 @@ footer { padding:36px 30px; text-align:center; font-size:var(--fs-small); color:
 .paper-actions a { text-decoration:underline; text-underline-offset:3px; }
 @media(min-width:651px) and (max-width:900px) { .slide.article { flex-basis:43%; } }
 @media(max-width:650px) {
-  .about-section { display:block; padding:23px 0 31px; }
-  .about-section h2 { margin-bottom:16px; }
+
+
   .project-selector { gap:13px; padding-top:14px; padding-bottom:20px; }
   .project-tab { min-height:76px; font-size:.85rem; flex-basis:168px; }
   .project-panel { padding:23px 20px; min-height:0; grid-template-columns:1fr; gap:20px; }
