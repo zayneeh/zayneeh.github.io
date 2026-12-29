@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zainab Tairu Website</title>
+  <title>Zainab Tairu | Research & personal notes</title>
+  <meta name="description" content="Zainab Tairu’s personal website: machine learning, chemical engineering, research, projects and notes.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23d63384'/><text x='50' y='50' font-size='40' fill='white' text-anchor='middle' dominant-baseline='central' font-family='Arial, sans-serif' font-weight='bold'>ZT</text></svg>">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
   <script>
     (function () {
       var t = null;
       try { t = localStorage.getItem('theme'); } catch (e) {}
-      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      if (!t) t = 'light';
       document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
@@ -18,156 +19,302 @@
 </head>
 <body>
   <nav aria-label="Sections">
+    <div class="nav-inner">
     <ul>
       <li><a href="#top">Home</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#publications">Publications</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#blog">Blog</a></li>
-      <li><a href="#articles">Articles</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#blog">News</a></li>
+      <li><a href="#articles">Writing</a></li>
       <li><a href="#resume">Resume</a></li>
     </ul>
     <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Switch theme">
       <i class="fas fa-sun" aria-hidden="true"></i>
     </button>
+    </div>
   </nav>
 
   <div class="container">
     <div class="content">
 
-      <div class="header" id="top">
-        <div class="header-left">
-          <img src="profile.jpg" alt="Zainab's Picture" class="profile-pic">
-        </div>
+      <header class="header" id="top">
         <div class="header-right">
-          <h1>Hey, I am Zainab Tairu.</h1>
-          <p class="tagline">Machine Learning Engineer | NLP Engineer | Polymer informatics | Ethical AI</p>
-          <div class="social-links">
-            <a href="https://www.linkedin.com/in/zainab-tairu" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/zayneeh" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-            <a href="https://medium.com/@tairuzainab" target="_blank" title="Medium"><i class="fab fa-medium"></i></a>
-            <a href="mailto:tairuzainab5@email.com" title="Email"><i class="fas fa-envelope"></i></a>
+          <p class="greeting">Hi, I’m</p>
+          <h1>Zainab Tairu<span>!</span></h1>
+          <p class="intro">I’m a machine learning researcher with a background in chemical engineering. Much of my research explores how machine learning can help us better understand materials and address problems in healthcare. I also work with natural language processing and speech technologies.</p>
+          <p class="intro-aside">Outside research, I love cooking, exploring new ideas and occasionally writing about things that pique my curiosity.</p>
+          <div class="social-links" aria-label="Find me online">
+            <a href="https://www.linkedin.com/in/zainab-tairu" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+            <a href="https://scholar.google.com/citations?user=lh73_NUAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
+            <a href="https://github.com/zayneeh" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+            <a href="https://medium.com/@tairuzainab" target="_blank" rel="noopener" aria-label="Medium"><i class="fab fa-medium" aria-hidden="true"></i> Medium</a>
+            <a href="mailto:tairuzainab5@email.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
           </div>
         </div>
-      </div>
+        <figure class="header-left">
+            <img src="profile.jpg" onerror="if (!this.dataset.fallback) { this.dataset.fallback='1'; this.src='https://zayneeh.github.io/profile.jpg'; }" alt="Portrait of Zainab Tairu" class="profile-pic" width="310" height="340">
 
-      <section id="about" class="section">
-        <h2>About Me</h2>
-        <p>I’m a machine learning engineer focused on NLP and speech technologies. I design AI-driven systems that support decision-making and automation across industries.</p>
-        <p>With a background in chemical engineering, I also explore how machine learning helps understand molecular systems in materials. My research explores this through enzymes and more recently through polymers, where I use ML to study structure–property relationships and material behavior.</p>
-        <p>Beyond technical work, I'm a very curious person, so I enjoy exploring connections between AI, science, and food, and I document my thoughts and discoveries on Medium.</p>
-      </section>
+        </figure>
+      </header>
 
-      <section id="publications" class="section">
-        <h2>Publications</h2>
-        <div class="pubs">
-        <div class="pub-group">
-          <div class="pub-venue">
-            <div class="pub-venue-name">In preparation</div>
-          </div>
-          <div class="pub-items">
-            <article class="pub">
-              <h3>A Review of Methodologies in Polymer Informatics with a Practical Benchmark</h3>
-              <p class="pub-authors"><span class="me">Zainab Tairu</span>, Amberbir Alemayoh, Ning Wang, Zhixin Pan</p>
-            </article>
-          </div>
-        </div>
-
-        <div class="pub-group">
-          <div class="pub-venue">
-            <div class="pub-venue-name">WiML @ NeurIPS 2026</div>
-            <div class="pub-status" data-state="accepted">Accepted</div>
-          </div>
-          <div class="pub-items">
-            <article class="pub">
-              <h3>NoiseLens: Evaluating Denoising for Diagnostic Information Preservation in Breast Ultrasound Imaging</h3>
-              <p class="pub-authors"><span class="me">Zainab Tairu</span>, Aramide Adebesin</p>
-            </article>
-            <article class="pub">
-              <h3>On the Theoretical Limits of Post-Hoc Explanation Faithfulness</h3>
-              <p class="pub-authors">Babatunde Ajala Abdulkareem, <span class="me">Zainab Tairu</span>, Ayomide Emmanuel Oyedare</p>
-            </article>
-          </div>
-        </div>
-
-        <div class="pub-group">
-          <div class="pub-venue">
-            <div class="pub-venue-name">LoResLM @ EACL 2026</div>
-            <div class="pub-status" data-state="published">Published</div>
-          </div>
-          <div class="pub-items">
-            <article class="pub">
-              <h3><a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank">Evaluating Retrieval-Augmented Generation for Medication Question Answering on Nigerian Drug Labels in Yorùbá</a></h3>
-              <p class="pub-authors">Aramide Adebesin, <span class="me">Zainab Tairu</span></p>
-              <p class="pub-links">
-                <a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank">Paper</a>
-                <a href="https://aclanthology.org/2026.loreslm-1.8.pdf" target="_blank">PDF</a>
-              </p>
-            </article>
-          </div>
-        </div>
+      <section id="about" class="section about-section">
+        <h2>More about me</h2>
+        <div class="about-text">
+          <p>I started out working with natural language processing and speech technologies, but my background in chemical engineering made me increasingly curious about how we can use machine learning to understand molecular systems. That curiosity led me from enzyme engineering to polymer informatics, and more recently to battery modelling.</p>
+          <p>My work in healthcare explores a different set of questions: how information can be preserved in medical images, and how language technologies can make health information more accessible, especially in Nigerian languages. I enjoy exploring the connections between these areas and figuring out what machine learning can actually tell us about the problems we study.</p>
         </div>
       </section>
 
-      <section id="projects" class="section slider loop">
+      <section id="projects" class="section projects-section">
         <div class="section-head">
-          <h2>Projects</h2>
-          <div class="slider-nav">
-            <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
-            <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+          <h2>Things I’ve built</h2>
+          <div class="slider-nav project-nav">
+            <button type="button" data-project-step="-1" aria-label="Previous project">←</button>
+            <button type="button" data-project-step="1" aria-label="Next project">→</button>
           </div>
         </div>
-        <div class="track">
-
-          <div class="slide">
-            <h3>Polymer Property Prediction with Polymer Representations</h3>
-            <p>Predicting polymer properties from different ways of representing polymers, built as an interactive notebook.</p>
-            <div class="slide-links"><a href="https://colab.research.google.com/drive/1Dza-WVx2HtzeQ4xs114Tf7iUCJPqHBOA?usp=sharing" target="_blank">Colab notebook</a></div>
+        <div class="project-workbench">
+          <div class="project-selector" role="tablist" aria-label="Select a project">
+            <button type="button" id="tab-battery" class="project-tab" data-tone="rose" role="tab" aria-selected="true" aria-controls="panel-battery" tabindex="0"><span class="tab-title">Battery simulation</span><span class="tab-subtitle">COMSOL</span></button>
+            <button type="button" id="tab-enzyme" class="project-tab" data-tone="sage" role="tab" aria-selected="false" aria-controls="panel-enzyme" tabindex="-1"><span class="tab-title">Enzyme engineering</span><span class="tab-subtitle">Protein design</span></button>
+            <button type="button" id="tab-polymer" class="project-tab" data-tone="lavender" role="tab" aria-selected="false" aria-controls="panel-polymer" tabindex="-1"><span class="tab-title">Polymer prediction</span><span class="tab-subtitle">Polymer informatics</span></button>
+            <button type="button" id="tab-food" class="project-tab" data-tone="gold" role="tab" aria-selected="false" aria-controls="panel-food" tabindex="-1"><span class="tab-title">Let Me Cook</span><span class="tab-subtitle">Nigerian food</span></button>
+            <button type="button" id="tab-risk" class="project-tab" data-tone="rose" role="tab" aria-selected="false" aria-controls="panel-risk" tabindex="-1"><span class="tab-title">Risk Analyzer</span><span class="tab-subtitle">Local language models</span></button>
+            <button type="button" id="tab-ulcer" class="project-tab" data-tone="sage" role="tab" aria-selected="false" aria-controls="panel-ulcer" tabindex="-1"><span class="tab-title">UlcerMate</span><span class="tab-subtitle">Health AI</span></button>
+            <button type="button" id="tab-voice" class="project-tab" data-tone="lavender" role="tab" aria-selected="false" aria-controls="panel-voice" tabindex="-1"><span class="tab-title">MediVoice</span><span class="tab-subtitle">Speech technologies</span></button>
+            <button type="button" id="tab-malaria" class="project-tab" data-tone="gold" role="tab" aria-selected="false" aria-controls="panel-malaria" tabindex="-1"><span class="tab-title">Malaria classifier</span><span class="tab-subtitle">Computer vision</span></button>
           </div>
-
-          <div class="slide">
-            <h3>Let Me Cook</h3>
-            <p>Initially designed to help users discover Nigerian recipes based on available ingredients. Now extended into a Food Archive for Nigerian meals, a growing collection of recipes and culinary knowledge.</p>
-            <div class="slide-links">
-              <a href="https://github.com/zayneeh/LET-ME-COOK" target="_blank">GitHub</a>
-              <a href="https://zeesfoodarchivee.netlify.app/" target="_blank">Food Archive</a>
+          <div class="project-panels">
+          <article id="panel-battery" class="project-panel has-gallery" role="tabpanel" aria-labelledby="tab-battery">
+            <div class="project-copy">
+              <h3>Lithium-Ion Battery Simulation</h3>
+              <p class="project-lede">A preliminary 3D COMSOL Multiphysics model of a lithium-ion pouch cell, investigating heat generation, charge transport and temperature distribution.</p>
+              <h4>What I modelled</h4>
+              <ul class="project-highlights">
+                    <li>Layered pouch-cell geometry with a mapped and swept finite element mesh.</li>
+                    <li>Coupled electrochemical transport with heat transfer and internal heat generation.</li>
+                    <li>Visualised electrode potential, electrolyte concentration and temperature fields.</li>
+              </ul>
+              <p class="project-note">This is an ongoing investigation. Quantitative validation and modelling temperature-induced separator degradation remain future work.</p>
+              <p class="project-result">Result so far: a working preliminary electrochemical-thermal battery model with numerical field visualisations.</p>
+            </div>
+            <div class="project-gallery">
+            <div class="gallery-image"><a class="gallery-full" href="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation/blob/main/3D%20Results/Temperature%20distribution.png?raw=true" target="_blank" rel="noopener noreferrer" aria-label="Open current figure in full size"><img src="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation/blob/main/3D%20Results/Temperature%20distribution.png?raw=true" alt="Preliminary three-dimensional temperature field in the pouch cell." class="gallery-current" loading="lazy"></a></div>
+            <p class="gallery-caption" aria-live="polite">Preliminary three-dimensional temperature field in the pouch cell.</p>
+            <div class="gallery-select" aria-label="Choose a figure">
+                <button type="button" data-image="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation/blob/main/3D%20Results/Temperature%20distribution.png?raw=true" data-caption="Preliminary three-dimensional temperature field in the pouch cell." aria-pressed="true">Temperature distribution</button>
+                <button type="button" data-image="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation/blob/main/3D%20Results/Electrode%20potential%20wrt%20to%20ground.png?raw=true" data-caption="Simulated electrode potential relative to ground." aria-pressed="false">Electrode potential</button>
+                <button type="button" data-image="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation/blob/main/3D%20Results/electrolyte%20salt%20concentration.png?raw=true" data-caption="Simulated salt concentration field within the electrolyte." aria-pressed="false">Electrolyte salt concentration</button>
+                <button type="button" data-image="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation/blob/main/mesh.png?raw=true" data-caption="Mesh resolving the layered cell geometry." aria-pressed="false">Finite element mesh</button>
             </div>
           </div>
-
-          <div class="slide">
-            <h3>Risk Analyzer</h3>
-            <p>A local tool that helps legal professionals and EB-1A petitioners find weaknesses in immigration petition drafts before submission, simulating a USCIS adjudicator's feedback with LLMs.</p>
-            <div class="slide-links"><a href="https://github.com/zayneeh/Risk-Analyzer" target="_blank">GitHub</a></div>
+          
+            <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div>
+          </article>
+          <article id="panel-enzyme" class="project-panel has-gallery" role="tabpanel" aria-labelledby="tab-enzyme" hidden>
+            <div class="project-copy">
+              <h3>Enzyme Engineering</h3>
+              <p class="project-lede">Exploring whether sequence mutations could yield a lipase with a predicted optimum temperature near 75°C.</p>
+              <h4>What I explored</h4>
+              <ul class="project-highlights">
+                    <li>Identified variable amino acid positions through sequence alignment and generated candidate variants.</li>
+                    <li>Used TOMER to predict optimum temperatures, and AlphaFold2 and ProtParam to assess predicted folding and physicochemical properties.</li>
+                    <li>W14H emerged as the most promising candidate in the computational screening.</li>
+              </ul>
+              <p class="project-note">The results are computational predictions; experimental validation is still needed.</p>
+              <p class="project-result">Result so far: a candidate lipase variant, W14H, with a predicted optimum temperature near 75°C.</p>
+            </div>
+            <div class="project-gallery">
+            <div class="gallery-image"><a class="gallery-full" href="https://miro.medium.com/v2/resize:fit:640/format:webp/1*BKJTOJhkkMDjn_-BS-wsGg.png" target="_blank" rel="noopener noreferrer" aria-label="Open current figure in full size"><img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*BKJTOJhkkMDjn_-BS-wsGg.png" alt="Predicted structure of a thermostable Bacillus sp. variant from my article." class="gallery-current" loading="lazy"></a></div>
+            <p class="gallery-caption" aria-live="polite">Predicted structure of a thermostable Bacillus sp. variant from my article.</p>
+            <div class="gallery-select" aria-label="Choose a figure">
+                <button type="button" data-image="https://miro.medium.com/v2/resize:fit:640/format:webp/1*BKJTOJhkkMDjn_-BS-wsGg.png" data-caption="Predicted structure of a thermostable Bacillus sp. variant from my article." aria-pressed="true">Predicted protein structure</button>
+                <button type="button" data-image="https://miro.medium.com/v2/resize:fit:700/1*r2YZb79vF4NE0rDptXttIA.png" data-caption="Poster describing the computational enzyme engineering workflow and results." aria-pressed="false">Research poster</button>
+            </div>
           </div>
-
-          <div class="slide">
-            <h3>Enzyme Engineering</h3>
-            <p>Used transformer-based protein models and the TOMER framework to design thermostable variants of Bacillus sp. lipase with predicted optimal activity around 75°C.</p>
+          
+            <div class="project-links"><a class="project-out-link" href="https://medium.com/@tairuzainab/enzymes-and-ai-3b0ed19c44c3" target="_blank" rel="noopener noreferrer">Read Enzymes and AI ↗</a></div>
+          </article>
+          <article id="panel-polymer" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-polymer" hidden>
+            <div class="project-copy">
+              <h3>Polymer Property Prediction with Polymer Representations</h3>
+              <p class="project-lede">An interactive notebook exploring how the way we represent a polymer affects machine learning-based property prediction.</p>
+              <h4>What I explored</h4>
+              <ul class="project-highlights">
+                    <li>Different molecular string representations of polymer repeat units.</li>
+                    <li>How representation choices affect the inputs supplied to ML models.</li>
+                    <li>Comparing property prediction performance using a consistent benchmark.</li>
+              </ul>
+              
+              
+            </div>
+            
+          
+            <aside class="project-outcomes">
+              <h4>What came out of it</h4>
+              <h5>An interactive comparison notebook</h5>
+              <p class="outcome-summary">The notebook brings polymer representations and property-prediction models into one experiment.</p>
+              <div class="outcome-item"><strong>Representation comparison</strong><p>Explore SMILES, P-SMILES and other molecular string encodings for polymer repeat units.</p></div><div class="outcome-item"><strong>Practical benchmark</strong><p>Compare model predictions from different representation choices using a consistent workflow.</p></div>
+            </aside>
+            <div class="project-links"><a class="project-out-link" href="https://colab.research.google.com/drive/1Dza-WVx2HtzeQ4xs114Tf7iUCJPqHBOA?usp=sharing" target="_blank" rel="noopener noreferrer">Open Colab notebook ↗</a></div>
+          </article>
+          <article id="panel-food" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-food" hidden>
+            <div class="project-copy">
+              <h3>Let Me Cook</h3>
+              <p class="project-lede">A food discovery tool that started with a simple question: what can I cook with what I already have?</p>
+              <h4>What I built</h4>
+              <ul class="project-highlights">
+                    <li>Ingredient-based recommendations for Nigerian meals.</li>
+                    <li>A recipe collection centred on Nigerian food and ingredients.</li>
+                    <li>An evolving Food Archive to document recipes and culinary knowledge.</li>
+              </ul>
+              
+              
+            </div>
+            
+          
+            <aside class="project-outcomes">
+              <h4>What came out of it</h4>
+              <h5>From a recommender to a food archive</h5>
+              <p class="outcome-summary">The original ingredient-to-recipe project grew into a web-based collection for Nigerian cooking.</p>
+              <div class="outcome-item"><strong>Recipe discovery</strong><p>Find meals based on ingredients already available at home.</p></div><div class="outcome-item"><strong>Nigerian food archive</strong><p>Explore documented recipes and culinary knowledge separately from the recommendation workflow.</p></div>
+            </aside>
+            <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/LET-ME-COOK" target="_blank" rel="noopener noreferrer">GitHub ↗</a> <a class="project-out-link" href="https://zeesfoodarchivee.netlify.app/" target="_blank" rel="noopener noreferrer">Food Archive ↗</a></div>
+          </article>
+          <article id="panel-risk" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-risk" hidden>
+            <div class="project-copy">
+              <h3>Risk Analyzer</h3>
+              <p class="project-lede">A local language-model tool for reviewing immigration petition drafts before submission.</p>
+              <h4>What I explored</h4>
+              <ul class="project-highlights">
+                    <li>Using an LLM to simulate adjudicator-style feedback on EB-1A petition drafts.</li>
+                    <li>Identifying weaknesses in the evidence or argument presented in a draft.</li>
+                    <li>Providing a structured review to support, rather than replace, professional judgement.</li>
+              </ul>
+              
+              
+            </div>
+            
+          
+            <aside class="project-outcomes">
+              <h4>What came out of it</h4>
+              <h5>An offline analysis and report pipeline</h5>
+              <p class="outcome-summary">The tool turns a draft into a structured Word report, providing feedback by EB-1A criterion.</p>
+              <div class="outcome-item"><strong>Local processing</strong><p>Mistral runs via Ollama, allowing the analysis to take place on the user’s machine.</p></div><div class="outcome-item"><strong>Actionable output</strong><p>Identifies weak evidence and missing elements, and suggests ways to strengthen the draft. It is not a legal determination.</p></div>
+            </aside>
+            <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/Risk-Analyzer" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </article>
+          <article id="panel-ulcer" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-ulcer" hidden>
+            <div class="project-copy">
+              <h3>UlcerMate</h3>
+              <p class="project-lede">A personal health tracking application that helps users record information relevant to ulcer management.</p>
+              <h4>What we built</h4>
+              <ul class="project-highlights">
+                    <li>Meal, pain, symptom and medication logging.</li>
+                    <li>A personal health record that brings those observations together.</li>
+                    <li>AI-assisted insights to help users better understand patterns in their records.</li>
+              </ul>
+              
+              
+            </div>
+            
+          
+            <aside class="project-outcomes">
+              <h4>What came out of it</h4>
+              <h5>A combined research application</h5>
+              <p class="outcome-summary">The prototype integrates a retrieval-based chatbot, a random forest flare-up model and a meal recommendation component.</p>
+              <div class="outcome-item"><strong>0.968 test F1</strong><p>Reported by the project on an augmented dataset with rule-derived flare-up labels.</p></div><div class="outcome-item"><strong>0.969 test ROC-AUC</strong><p>Promising prototype evaluation, not evidence of clinically validated performance.</p></div>
+            </aside>
+            <div class="project-links"><a class="project-out-link" href="https://github.com/Adebesin-Aramide/Ulcer_Management_System" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </article>
+          <article id="panel-voice" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-voice" hidden>
+            <div class="project-copy">
+              <h3>MediVoice</h3>
+              <p class="project-lede">A collaborative healthcare voice assistant exploring how speech technologies can support communication between patients and doctors.</p>
+              <h4>What we explored</h4>
+              <ul class="project-highlights">
+                    <li>Speech-based interaction for healthcare communication.</li>
+                    <li>A voice assistant that aims to make patient-doctor interactions more accessible.</li>
+              </ul>
+              
+              
+            </div>
+            
+          
+            <aside class="project-outcomes">
+              <h4>What came out of it</h4>
+              <h5>Exploring medication-label interpretation</h5>
+              <p class="outcome-summary">In addition to the voice-assistant concept, the related medication-label pilot compares two AI pipelines.</p>
+              <div class="outcome-item"><strong>70.00% F1</strong><p>OCR followed by a language model, evaluated on a pilot set of 100 labels.</p></div><div class="outcome-item"><strong>71.56% F1</strong><p>Vision-language model on the same pilot comparison. Further validation is needed.</p></div>
+            </aside>
+            <div class="project-links"><a class="project-out-link" href="https://github.com/Adebesin-Aramide/Medivoice" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </article>
+          <article id="panel-malaria" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-malaria" hidden>
+            <div class="project-copy">
+              <h3>Malaria Blood Smear Classifier</h3>
+              <p class="project-lede">A machine learning classifier for differentiating infected and uninfected cells in malaria blood smear images.</p>
+              <h4>What I explored</h4>
+              <ul class="project-highlights">
+                    <li>Binary image classification on blood smear images.</li>
+                    <li>Computer vision as a potential support tool for malaria screening.</li>
+                    <li>An interactive demo that exposes the classifier for exploration.</li>
+              </ul>
+              <p class="project-note">This is a research demonstration, not a clinically validated diagnostic tool.</p>
+              
+            </div>
+            
+          
+            <aside class="project-outcomes">
+              <h4>What came out of it</h4>
+              <h5>An interactive prediction demo</h5>
+              <p class="outcome-summary">The classifier was exposed through a Hugging Face demo for exploring predictions on blood smear images.</p>
+              <div class="outcome-item"><strong>Two output classes</strong><p>Parasitised vs. uninfected images.</p></div><div class="outcome-item"><strong>Usable interface</strong><p>The interactive demonstration lets visitors explore the model without running the code locally.</p></div>
+            </aside>
+            <div class="project-links"><a class="project-out-link" href="https://huggingface.co/spaces/Zayneeh/Malaria_Pred" target="_blank" rel="noopener noreferrer">Try the demo ↗</a></div>
+          </article>
           </div>
+        </div>
+      </section>
 
-          <div class="slide">
-            <h3>UlcerMate</h3>
-            <p>An AI-powered app for logging meals, pain levels, symptoms, and medications, building a personal health record that drives tailored ulcer management insights.</p>
-            <div class="slide-links"><a href="https://github.com/Adebesin-Aramide/Ulcer_Management_System" target="_blank">GitHub</a></div>
+      <section id="publications" class="section publications-section">
+        <h2>Publications</h2>
+        <div class="publication-layout">
+          <div class="publication-group">
+            <div class="publication-venue"><span class="venue-main">In preparation</span></div>
+            <div class="publication-items"><article class="paper">
+              <h3>A Review of Methodologies in Polymer Informatics with a Practical Benchmark</h3>
+              <p class="paper-authors"><strong>Zainab Tairu</strong>, Amberbir Alemayoh, Ning Wang, Zhixin Pan</p>
+            </article></div>
           </div>
-
-          <div class="slide">
-            <h3>MediVoice</h3>
-            <p>An AI-powered healthcare voice assistant (collaborative project) that streamlines patient-doctor communication through speech technology.</p>
-            <div class="slide-links"><a href="https://github.com/Adebesin-Aramide/Medivoice" target="_blank">GitHub</a></div>
+          <div class="publication-group">
+            <div class="publication-venue"><span class="venue-main">WiML @ NeurIPS 2026</span><span class="venue-status">Accepted</span></div>
+            <div class="publication-items"><article class="paper">
+              <h3><a href="https://openreview.net/forum?id=6CI3fGy0ZP" target="_blank" rel="noopener noreferrer">NoiseLens: Evaluating Denoising for Diagnostic Information Preservation in Breast Ultrasound Imaging</a></h3>
+              <p class="paper-authors"><strong>Zainab Tairu</strong>, Aramide Adebesin</p>
+              <div class="paper-actions"><a href="https://openreview.net/forum?id=6CI3fGy0ZP" target="_blank" rel="noopener noreferrer">OpenReview ↗</a></div>
+            </article><article class="paper">
+              <h3><a href="https://openreview.net/forum?id=1onyEscFGp" target="_blank" rel="noopener noreferrer">On the Theoretical Limits of Post-Hoc Explanation Faithfulness</a></h3>
+              <p class="paper-authors">Babatunde Ajala Abdulkareem, <strong>Zainab Tairu</strong>, Ayomide Emmanuel Oyedare</p>
+              <div class="paper-actions"><a href="https://openreview.net/forum?id=1onyEscFGp" target="_blank" rel="noopener noreferrer">OpenReview ↗</a></div>
+            </article></div>
           </div>
-
-          <div class="slide">
-            <h3>Malaria Blood Smear Classifier</h3>
-            <p>A binary classification model that detects infected vs. uninfected blood smear images, contributing to early malaria diagnosis tools.</p>
-            <div class="slide-links"><a href="https://huggingface.co/spaces/Zayneeh/Malaria_Pred" target="_blank">Hugging Face demo</a></div>
+          <div class="publication-group">
+            <div class="publication-venue"><span class="venue-main">LoResLM @ EACL 2026</span><span class="venue-status">Published</span></div>
+            <div class="publication-items"><article class="paper">
+              <h3><a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank" rel="noopener noreferrer">Evaluating Retrieval-Augmented Generation for Medication Question Answering on Nigerian Drug Labels in Yorùbá</a></h3>
+              <p class="paper-authors">Aramide Adebesin, <strong>Zainab Tairu</strong></p>
+              <div class="paper-actions">
+                <a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank" rel="noopener noreferrer">Read paper ↗</a>
+                <a href="https://aclanthology.org/2026.loreslm-1.8.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+              </div>
+            </article></div>
           </div>
-
         </div>
       </section>
 
       <section id="blog" class="section">
-        <h2>Blog</h2>
+        <h2>What I’ve been up to</h2>
 
         <div class="ticker" id="ticker">
           <div class="ticker-date" aria-hidden="true">
@@ -178,7 +325,7 @@
             <div class="blog-group">
               <div class="blog-date">October 2026</div>
               <ul>
-                <li>Awarded over <strong>$2,000</strong> in travel funding from <a href="https://www.wiml.org/" target="_blank">Women in Machine Learning (WiML)</a> to attend NeurIPS 2026 in Sydney, Australia, and present my research poster.</li>
+                <li>Awarded over <strong>$2,000</strong> in travel funding from <a href="https://www.wiml.org/" target="_blank" rel="noopener noreferrer">Women in Machine Learning (WiML)</a> to attend NeurIPS 2026 in Sydney, Australia, and present my research poster.</li>
                 <li>Earned my <strong>Basic Offshore Safety Induction and Emergency Training (BOSIET)</strong> certification.</li>
               </ul>
             </div>
@@ -194,7 +341,7 @@
               <div class="blog-date">August 2026</div>
               <ul>
                 <li>Attended the <strong>Nigeria Annual International Conference and Exhibition (NAICE 2026)</strong>.</li>
-                <li>Volunteered at and attended <a href="https://deeplearningindaba.com/" target="_blank">Deep Learning Indaba 2026</a>.</li>
+                <li>Volunteered at and attended <a href="https://deeplearningindaba.com/" target="_blank" rel="noopener noreferrer">Deep Learning Indaba 2026</a>.</li>
                 <li>Attended a <a href="https://lnkd.in/p/epFVSZh6" target="_blank" rel="noopener noreferrer">Hydroserve Water Management and Control Workshop</a>, focused on water shut-off and managing unwanted water production in oil wells.</li>
               </ul>
             </div>
@@ -209,42 +356,42 @@
             <div class="blog-group">
               <div class="blog-date">May 2026</div>
               <ul>
-                <li>Joined <a href="https://www.nnpcgroup.com/" target="_blank">NNPC</a> Upstream Investment Management Services as a <strong>Process Intern</strong>.</li>
+                <li>Joined <a href="https://www.nnpcgroup.com/" target="_blank" rel="noopener noreferrer">NNPC</a> Upstream Investment Management Services as a <strong>Process Intern</strong>.</li>
               </ul>
             </div>
 
             <div class="blog-group">
               <div class="blog-date">April 2026</div>
               <ul>
-                <li>Joined <a href="https://karimi.ai/" target="_blank">Karimi Talent</a> to support research and information management.</li>
+                <li>Joined <a href="https://karimi.ai/" target="_blank" rel="noopener noreferrer">Karimi Talent</a> to support research and information management.</li>
               </ul>
             </div>
 
             <div class="blog-group">
               <div class="blog-date">February 2026</div>
               <ul>
-                <li>Presented our paper, <a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank"><em>Evaluating Retrieval-Augmented Generation for Medication Question Answering on Nigerian Drug Labels in Yorùbá</em></a>, at the <strong>LoResLM workshop at EACL 2026</strong>.</li>
+                <li>Presented our paper, <a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank" rel="noopener noreferrer"><em>Evaluating Retrieval-Augmented Generation for Medication Question Answering on Nigerian Drug Labels in Yorùbá</em></a>, at the <strong>LoResLM workshop at EACL 2026</strong>.</li>
               </ul>
             </div>
 
             <div class="blog-group">
               <div class="blog-date">January 2026</div>
               <ul>
-                <li>Our paper, <a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank"><em>Evaluating Retrieval-Augmented Generation for Medication Question Answering on Nigerian Drug Labels in Yorùbá</em></a>, was accepted to the <strong>LoResLM workshop at EACL 2026</strong>.</li>
+                <li>Our paper, <a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank" rel="noopener noreferrer"><em>Evaluating Retrieval-Augmented Generation for Medication Question Answering on Nigerian Drug Labels in Yorùbá</em></a>, was accepted to the <strong>LoResLM workshop at EACL 2026</strong>.</li>
               </ul>
             </div>
 
             <div class="blog-group">
               <div class="blog-date">November 2025</div>
               <ul>
-                <li>Appointed Lead of the <a href="https://datasciencenigeria.org/" target="_blank">Data Science Nigeria</a> OAU chapter, where I coordinate community activities, mentor members, and promote data science engagement and initiatives within the university.</li>
+                <li>Appointed Lead of the <a href="https://datasciencenigeria.org/" target="_blank" rel="noopener noreferrer">Data Science Nigeria</a> OAU chapter, where I coordinate community activities, mentor members, and promote data science engagement and initiatives within the university.</li>
               </ul>
             </div>
 
             <div class="blog-group">
               <div class="blog-date">October 2025</div>
               <ul>
-                <li>Joined <a href="https://www.nnpcgroup.com/" target="_blank">NNPC</a> Upstream Investment Management Services as an intern, gaining practical exposure to upstream operations, data analysis, and strategic investment planning in the energy sector.</li>
+                <li>Joined <a href="https://www.nnpcgroup.com/" target="_blank" rel="noopener noreferrer">NNPC</a> Upstream Investment Management Services as an intern, gaining practical exposure to upstream operations, data analysis, and strategic investment planning in the energy sector.</li>
               </ul>
             </div>
           </div>
@@ -253,20 +400,29 @@
 
       <section id="articles" class="section slider">
         <div class="section-head">
-          <h2>Articles</h2>
+          <h2>Things I’ve written</h2>
           <div class="slider-nav">
-            <button type="button" data-dir="-1" aria-label="Previous">&#8249;</button>
-            <button type="button" data-dir="1" aria-label="Next">&#8250;</button>
+            <button type="button" data-dir="-1" aria-label="Previous item">&#8249;</button>
+            <button type="button" data-dir="1" aria-label="Next item">&#8250;</button>
           </div>
         </div>
-        <div class="track">
+        <div class="track" tabindex="0" aria-label="Scrollable items">
+
+
+          <div class="slide article">
+            <img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*BKJTOJhkkMDjn_-BS-wsGg.png" class="protein-article" alt="Thermostable lipase protein structure" loading="lazy">
+            <div class="slide-meta">Medium, 5 min read</div>
+            <h3>Enzymes and AI</h3>
+            <p>How my curiosity about enzymes led me to computationally explore thermostable lipase variants.</p>
+            <div class="slide-links"><a href="https://medium.com/@tairuzainab/enzymes-and-ai-3b0ed19c44c3" target="_blank" rel="noopener noreferrer">Read on Medium</a></div>
+          </div>
 
           <div class="slide article">
             <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*rga89V3PD8QukOWRIphBZg.png" alt="MOF Discovery Article">
             <div class="slide-meta">Medium, 6 min read</div>
             <h3>How Artificial Intelligence is Influencing MOF Discovery</h3>
             <p>An exploration of how machine learning is transforming the way we design MOFs.</p>
-            <div class="slide-links"><a href="https://medium.com/@tairuzainab/how-artificial-intelligence-is-influencing-mof-discovery-ae3ea300ce70" target="_blank">Read on Medium</a></div>
+            <div class="slide-links"><a href="https://medium.com/@tairuzainab/how-artificial-intelligence-is-influencing-mof-discovery-ae3ea300ce70" target="_blank" rel="noopener noreferrer">Read on Medium</a></div>
           </div>
 
           <div class="slide article">
@@ -274,7 +430,7 @@
             <div class="slide-meta">Data Science Collective, 18 min read</div>
             <h3>How to Read a Research Paper and Actually Understand It: A Walkthrough with the PolyBERT Paper</h3>
             <p>A practical walkthrough of how to critically read, understand, and evaluate a machine learning research paper using the PolyBERT paper as an example.</p>
-            <div class="slide-links"><a href="https://medium.com/data-science-collective/how-to-read-a-research-paper-and-actually-understand-it-a-walkthrough-with-the-polybert-paper-d435f3c88639" target="_blank">Read on Medium</a></div>
+            <div class="slide-links"><a href="https://medium.com/data-science-collective/how-to-read-a-research-paper-and-actually-understand-it-a-walkthrough-with-the-polybert-paper-d435f3c88639" target="_blank" rel="noopener noreferrer">Read on Medium</a></div>
           </div>
 
         </div>
@@ -282,18 +438,18 @@
 
       <section id="resume" class="section">
         <h2>Resume</h2>
-        <p class="resume-text">Download my resume to learn more about my professional experience and qualifications.</p>
-        <a href="resumes/Industry.pdf" class="resume-btn" target="_blank">Resume</a>
+        <a href="resumes/Industry.pdf" class="resume-btn" target="_blank" rel="noopener noreferrer">View my résumé <span aria-hidden="true">↗</span></a>
       </section>
 
     </div>
   </div>
 
   <footer>
-    <p>© 2026 Zainab Tairu. Last updated: October 2026</p>
+    <p>© 2026 Zainab Tairu. Last updated: December 2026</p>
   </footer>
 
-  <script>
+
+<script>
     // ---- Light / dark toggle ----
     const root = document.documentElement;
     const toggle = document.getElementById('theme-toggle');
@@ -310,6 +466,124 @@
     });
     paintToggle();
 
+
+    // ---- Scroll-driven project carousel: centre focus updates the expanded project. ----
+    (function () {
+      const selector = document.querySelector('.project-selector');
+      const tabs = [...selector.querySelectorAll('.project-tab')];
+      const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+      const total = tabs.length;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      let active = -1, highlighted = null, raf = 0, settleTimer;
+      // The real tabs remain keyboard-accessible. Visual copies allow continuous wrapping.
+      tabs.forEach((tab, i) => tab.dataset.projectIndex = i);
+      function copies() {
+        return tabs.map(tab => {
+          const copy = tab.cloneNode(true);
+          copy.removeAttribute('id');
+          copy.removeAttribute('aria-controls');
+          copy.removeAttribute('aria-selected');
+          copy.setAttribute('aria-hidden','true');
+          copy.classList.add('project-copy-tab');
+          copy.tabIndex = -1;
+          return copy;
+        });
+      }
+      selector.prepend(...copies());
+      selector.append(...copies());
+      const cards = [...selector.querySelectorAll('.project-tab')];
+      const indexOf = card => Number(card.dataset.projectIndex);
+      const center = card => card.offsetLeft + card.offsetWidth / 2;
+      const posFor = card => center(card) - selector.clientWidth / 2;
+      const nearest = (candidates = cards) => {
+        const mid = selector.scrollLeft + selector.clientWidth / 2;
+        return candidates.reduce((best, card) => Math.abs(center(card) - mid) < Math.abs(center(best) - mid) ? card : best, candidates[0]);
+      };
+      function updatePanel(index) {
+        if (active === index) return;
+        active = index;
+        tabs.forEach((tab,i) => {
+          const on = i === index;
+          tab.setAttribute('aria-selected', String(on));
+          tab.tabIndex = on ? 0 : -1;
+          panels[i].hidden = !on;
+        });
+      }
+      function paint() {
+        raf = 0;
+        const card = nearest();
+        if (card !== highlighted) {
+          if (highlighted) highlighted.classList.remove('is-highlighted');
+          highlighted = card;
+          highlighted.classList.add('is-highlighted');
+        }
+        updatePanel(indexOf(card));
+      }
+      function centerOn(card, smooth = true) {
+        selector.scrollTo({left:posFor(card), behavior:smooth && !reduceMotion.matches ? 'smooth' : 'auto'});
+      }
+      function settle() {
+        paint();
+        const card = nearest();
+        if (card.classList.contains('project-copy-tab')) {
+          const real = tabs[indexOf(card)];
+          selector.style.scrollSnapType = 'none';
+          centerOn(real, false);
+          requestAnimationFrame(() => {
+            selector.style.scrollSnapType = '';
+            paint();
+          });
+        }
+      }
+      function selectProject(index, useFocus = false) {
+        index = (index + total) % total;
+        const candidate = nearest(cards.filter(card => indexOf(card) === index));
+        if (useFocus) tabs[index].focus({preventScroll:true});
+        centerOn(candidate, !useFocus);
+        if (useFocus) { updatePanel(index); requestAnimationFrame(paint); }
+      }
+      selector.addEventListener('scroll', () => {
+        if (!raf) raf = requestAnimationFrame(paint);
+        clearTimeout(settleTimer);
+        settleTimer = setTimeout(settle, 120);
+      }, {passive:true});
+      selector.addEventListener('click', e => {
+        const card = e.target.closest('.project-tab');
+        if (!card) return;
+        if (card.classList.contains('project-copy-tab')) e.preventDefault();
+        centerOn(card);
+      });
+      tabs.forEach(tab => tab.addEventListener('keydown', e => {
+        let next;
+        if (e.key === 'ArrowRight') next = active + 1;
+        else if (e.key === 'ArrowLeft') next = active - 1;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = total - 1;
+        else return;
+        e.preventDefault();
+        selectProject(next, true);
+      }));
+      document.querySelectorAll('[data-project-step]').forEach(button =>
+        button.addEventListener('click', () => selectProject(active + Number(button.dataset.projectStep))));
+      window.addEventListener('resize', () => { centerOn(tabs[active < 0 ? 0 : active], false); paint(); });
+      centerOn(tabs[0], false);
+      paint();
+      // Every original research figure can be selected and opened at its full size.
+      document.querySelectorAll('.project-gallery').forEach(gallery => {
+        const image = gallery.querySelector('.gallery-current');
+        const full = gallery.querySelector('.gallery-full');
+        const caption = gallery.querySelector('.gallery-caption');
+        const options = [...gallery.querySelectorAll('[data-image]')];
+        options.forEach(option => option.addEventListener('click', () => {
+          image.src = option.dataset.image;
+          image.alt = option.dataset.caption;
+          full.href = option.dataset.image;
+          caption.textContent = option.dataset.caption;
+          options.forEach(b => b.setAttribute('aria-pressed', String(b === option)));
+        }));
+      });
+    })();
+
     // ---- Nav: highlight the section you're in ----
     const navList = document.querySelector('nav ul');
     const navLinks = [...document.querySelectorAll('nav a')];
@@ -318,7 +592,7 @@
 
     function setActive() {
       ticking = false;
-      const line = 56 + 80; // nav height + a little breathing room
+      const line = document.querySelector('nav').offsetHeight + 80; // nav height + a little breathing room
       let idx = 0;
       targets.forEach((el, i) => { if (el.getBoundingClientRect().top <= line) idx = i; });
       if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) idx = targets.length - 1;
@@ -389,73 +663,6 @@
       update();
     });
 
-    // ---- Projects: endless carousel, centred card grows ----
-    document.querySelectorAll('.slider.loop').forEach(slider => {
-      const track = slider.querySelector('.track');
-      const originals = [...track.children];
-      const n = originals.length;
-      const copies = () => originals.map(c => {
-        const k = c.cloneNode(true);
-        k.setAttribute('aria-hidden', 'true');
-        k.querySelectorAll('a').forEach(a => a.tabIndex = -1);
-        return k;
-      });
-      track.prepend(...copies(), ...copies());   // 2 sets before
-      track.append(...copies(), ...copies());    // 2 sets after
-      const cards = [...track.children];
-      const first = 2 * n;                       // first real card
-
-      const gap = () => parseFloat(getComputedStyle(track).columnGap) || 0;
-      const step = () => cards[0].offsetWidth + gap();
-      const setW = () => cards[n].offsetLeft - cards[0].offsetLeft;
-      const posFor = c => c.offsetLeft - (track.clientWidth - c.offsetWidth) / 2;
-      const centerOn = (c, smooth) => track.scrollTo({ left: posFor(c), behavior: smooth ? 'smooth' : 'auto' });
-
-      function paint() {
-        const mid = track.scrollLeft + track.clientWidth / 2;
-        const reach = step();
-        cards.forEach(c => {
-          const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid);
-          const t = Math.max(0, 1 - d / reach);
-          c.style.transform = 'scale(' + (1 + 0.12 * t).toFixed(3) + ')';
-          c.style.opacity = (0.45 + 0.55 * t).toFixed(3);
-        });
-      }
-
-      // When scrolling stops, silently jump a whole set so the row never runs out.
-      function wrap() {
-        const w = setW(), base = posFor(cards[first]);
-        let l = track.scrollLeft;
-        while (l < base - w / 2) l += w;
-        while (l >= base + w / 2) l -= w;
-        if (l !== track.scrollLeft) {
-          track.style.scrollSnapType = 'none';
-          track.scrollLeft = l;
-          requestAnimationFrame(() => { track.style.scrollSnapType = ''; paint(); });
-        }
-      }
-
-      let timer;
-      track.addEventListener('scroll', () => {
-        requestAnimationFrame(paint);
-        clearTimeout(timer);
-        timer = setTimeout(wrap, 140);
-      }, { passive: true });
-
-      slider.querySelectorAll('[data-dir]').forEach(b => b.addEventListener('click', () =>
-        track.scrollBy({ left: step() * Number(b.dataset.dir), behavior: 'smooth' })));
-
-      // click a side card to bring it to the middle
-      track.addEventListener('click', e => {
-        const c = e.target.closest('.slide');
-        if (!c || e.target.closest('a')) return;
-        if (Math.abs(posFor(c) - track.scrollLeft) > 8) centerOn(c, true);
-      });
-
-      window.addEventListener('resize', () => { centerOn(cards[first], false); paint(); });
-      centerOn(cards[first], false);
-      paint();
-    });
   </script>
 </body>
 </html>
