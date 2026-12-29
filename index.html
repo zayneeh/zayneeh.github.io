@@ -159,7 +159,7 @@
             </aside>
             <div class="project-links"><a class="project-out-link" href="https://colab.research.google.com/drive/1Dza-WVx2HtzeQ4xs114Tf7iUCJPqHBOA?usp=sharing" target="_blank" rel="noopener noreferrer">Open Colab notebook ↗</a></div>
           </article>
-          <article id="panel-food" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-food" hidden>
+          <article id="panel-food" class="project-panel has-outcomes has-gallery has-interface" role="tabpanel" aria-labelledby="tab-food" hidden>
             <div class="project-copy">
               <h3>Let Me Cook</h3>
               <p class="project-lede">A food discovery tool that started with a simple question: what can I cook with what I already have?</p>
@@ -171,15 +171,21 @@
               </ul>
               
               
-            </div>
-            
-          
             <aside class="project-outcomes">
               <h4>What came out of it</h4>
               <h5>From a recommender to a food archive</h5>
               <p class="outcome-summary">The original ingredient-to-recipe project grew into a web-based collection for Nigerian cooking.</p>
               <div class="outcome-item"><strong>Recipe discovery</strong><p>Find meals based on ingredients already available at home.</p></div><div class="outcome-item"><strong>Nigerian food archive</strong><p>Explore documented recipes and culinary knowledge separately from the recommendation workflow.</p></div>
             </aside>
+            </div>
+            <div class="project-gallery interface-gallery">
+              <div class="gallery-image interface-image "><a class="gallery-full" href="assets/food-archive.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size interface screenshot"><img src="assets/food-archive.jpg" alt="The live Nigerian Food Archive website." class="gallery-current" loading="lazy"></a></div>
+              <p class="gallery-caption" aria-live="polite">The live Nigerian Food Archive website.</p>
+              <div class="gallery-select" aria-label="Choose an interface screenshot">
+                <button type="button" data-image="assets/food-archive.jpg" data-caption="The live Nigerian Food Archive website." aria-pressed="true">Food Archive</button>
+                <button type="button" data-image="assets/food-recommender.jpg" data-caption="The ingredient recommender on the Food Archive website." aria-pressed="false">Ingredient recommender</button>
+              </div>
+            </div>
             <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/LET-ME-COOK" target="_blank" rel="noopener noreferrer">GitHub ↗</a> <a class="project-out-link" href="https://zeesfoodarchivee.netlify.app/" target="_blank" rel="noopener noreferrer">Food Archive ↗</a></div>
           </article>
           <article id="panel-risk" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-risk" hidden>
@@ -250,7 +256,7 @@
             </aside>
             <div class="project-links"><a class="project-out-link" href="https://github.com/Adebesin-Aramide/Medivoice" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
           </article>
-          <article id="panel-malaria" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-malaria" hidden>
+          <article id="panel-malaria" class="project-panel has-outcomes has-gallery has-interface" role="tabpanel" aria-labelledby="tab-malaria" hidden>
             <div class="project-copy">
               <h3>Malaria Blood Smear Classifier</h3>
               <p class="project-lede">A machine learning classifier for differentiating infected and uninfected cells in malaria blood smear images.</p>
@@ -262,15 +268,17 @@
               </ul>
               <p class="project-note">This is a research demonstration, not a clinically validated diagnostic tool.</p>
               
-            </div>
-            
-          
             <aside class="project-outcomes">
               <h4>What came out of it</h4>
               <h5>An interactive prediction demo</h5>
               <p class="outcome-summary">The classifier was exposed through a Hugging Face demo for exploring predictions on blood smear images.</p>
               <div class="outcome-item"><strong>Two output classes</strong><p>Parasitised vs. uninfected images.</p></div><div class="outcome-item"><strong>Usable interface</strong><p>The interactive demonstration lets visitors explore the model without running the code locally.</p></div>
             </aside>
+            </div>
+            <div class="project-gallery interface-gallery">
+              <div class="gallery-image interface-image interface-malaria"><a class="gallery-full" href="assets/malaria-predictor.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size interface screenshot"><img src="assets/malaria-predictor.jpg" alt="The live malaria image-upload and prediction interface on Hugging Face." class="gallery-current" loading="lazy"></a></div>
+              <p class="gallery-caption" aria-live="polite">The live malaria image-upload and prediction interface on Hugging Face.</p>
+            </div>
             <div class="project-links"><a class="project-out-link" href="https://huggingface.co/spaces/Zayneeh/Malaria_Pred" target="_blank" rel="noopener noreferrer">Try the demo ↗</a></div>
           </article>
           </div>
@@ -577,7 +585,7 @@
         options.forEach(option => option.addEventListener('click', () => {
           image.src = option.dataset.image;
           image.alt = option.dataset.caption;
-          full.href = option.dataset.image;
+          full.href = option.dataset.full || option.dataset.image;
           caption.textContent = option.dataset.caption;
           options.forEach(b => b.setAttribute('aria-pressed', String(b === option)));
         }));
