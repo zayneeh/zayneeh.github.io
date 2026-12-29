@@ -66,7 +66,7 @@
           </div>
         </div>
         <div class="project-workbench">
-          <div class="project-selector" role="tablist" aria-label="Select a project">
+          <div class="project-selector" role="tablist" aria-label="Explore projects: hover, scroll or tap to preview">
             <button type="button" id="tab-battery" class="project-tab" data-tone="rose" role="tab" aria-selected="true" aria-controls="panel-battery" tabindex="0"><span class="tab-title">Battery simulation</span><span class="tab-subtitle">COMSOL</span></button>
             <button type="button" id="tab-enzyme" class="project-tab" data-tone="sage" role="tab" aria-selected="false" aria-controls="panel-enzyme" tabindex="-1"><span class="tab-title">Enzyme engineering</span><span class="tab-subtitle">Protein design</span></button>
             <button type="button" id="tab-polymer" class="project-tab" data-tone="lavender" role="tab" aria-selected="false" aria-controls="panel-polymer" tabindex="-1"><span class="tab-title">Polymer prediction</span><span class="tab-subtitle">Polymer informatics</span></button>
@@ -76,19 +76,14 @@
             <button type="button" id="tab-voice" class="project-tab" data-tone="lavender" role="tab" aria-selected="false" aria-controls="panel-voice" tabindex="-1"><span class="tab-title">MediVoice</span><span class="tab-subtitle">Speech technologies</span></button>
             <button type="button" id="tab-malaria" class="project-tab" data-tone="gold" role="tab" aria-selected="false" aria-controls="panel-malaria" tabindex="-1"><span class="tab-title">Malaria classifier</span><span class="tab-subtitle">Computer vision</span></button>
           </div>
-          <div class="project-panels">
-          <article id="panel-battery" class="project-panel has-gallery" role="tabpanel" aria-labelledby="tab-battery">
+          <div class="project-panels" hidden>
+            <button class="project-dismiss" type="button" aria-label="Close project preview" title="Close preview">×</button>
+          <article id="panel-battery" class="project-panel has-gallery" role="tabpanel" aria-labelledby="tab-battery" hidden>
             <div class="project-copy">
               <h3>Lithium-Ion Battery Simulation</h3>
-              <p class="project-lede">A preliminary 3D COMSOL Multiphysics model of a lithium-ion pouch cell, investigating heat generation, charge transport and temperature distribution.</p>
-              <h4>What I modelled</h4>
-              <ul class="project-highlights">
-                    <li>Layered pouch-cell geometry with a mapped and swept finite element mesh.</li>
-                    <li>Coupled electrochemical transport with heat transfer and internal heat generation.</li>
-                    <li>Visualised electrode potential, electrolyte concentration and temperature fields.</li>
-              </ul>
-              <p class="project-note">This is an ongoing investigation. Quantitative validation and modelling temperature-induced separator degradation remain future work.</p>
-              <p class="project-result">Result so far: a working preliminary electrochemical-thermal battery model with numerical field visualisations.</p>
+              <p class="project-lede">A 3D COMSOL model connecting electrochemistry and heat transfer in a lithium-ion pouch cell.</p>
+              <p class="project-result">Preliminary temperature, potential and concentration fields; validation and separator degradation are ongoing.</p>
+              <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div>
             </div>
             <div class="project-gallery">
             <div class="gallery-image"><a class="gallery-full" href="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation/blob/main/3D%20Results/Temperature%20distribution.png?raw=true" target="_blank" rel="noopener noreferrer" aria-label="Open current figure in full size"><img src="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation/blob/main/3D%20Results/Temperature%20distribution.png?raw=true" alt="Preliminary three-dimensional temperature field in the pouch cell." class="gallery-current" loading="lazy"></a></div>
@@ -100,21 +95,13 @@
                 <button type="button" data-image="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation/blob/main/mesh.png?raw=true" data-caption="Mesh resolving the layered cell geometry." aria-pressed="false">Finite element mesh</button>
             </div>
           </div>
-          
-            <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/Lithuim-Ion-battery-Simulation" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div>
           </article>
           <article id="panel-enzyme" class="project-panel has-gallery" role="tabpanel" aria-labelledby="tab-enzyme" hidden>
             <div class="project-copy">
               <h3>Enzyme Engineering</h3>
-              <p class="project-lede">Exploring whether sequence mutations could yield a lipase with a predicted optimum temperature near 75°C.</p>
-              <h4>What I explored</h4>
-              <ul class="project-highlights">
-                    <li>Identified variable amino acid positions through sequence alignment and generated candidate variants.</li>
-                    <li>Used TOMER to predict optimum temperatures, and AlphaFold2 and ProtParam to assess predicted folding and physicochemical properties.</li>
-                    <li>W14H emerged as the most promising candidate in the computational screening.</li>
-              </ul>
-              <p class="project-note">The results are computational predictions; experimental validation is still needed.</p>
-              <p class="project-result">Result so far: a candidate lipase variant, W14H, with a predicted optimum temperature near 75°C.</p>
+              <p class="project-lede">Computational design of a thermostable lipase using sequence screening and AlphaFold2.</p>
+              <p class="project-result">W14H: predicted optimum near 75°C; experimental validation is still needed.</p>
+              <div class="project-links"><a class="project-out-link" href="https://medium.com/@tairuzainab/enzymes-and-ai-3b0ed19c44c3" target="_blank" rel="noopener noreferrer">Read Enzymes and AI ↗</a></div>
             </div>
             <div class="project-gallery">
             <div class="gallery-image"><a class="gallery-full" href="https://miro.medium.com/v2/resize:fit:640/format:webp/1*BKJTOJhkkMDjn_-BS-wsGg.png" target="_blank" rel="noopener noreferrer" aria-label="Open current figure in full size"><img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*BKJTOJhkkMDjn_-BS-wsGg.png" alt="Predicted structure of a thermostable Bacillus sp. variant from my article." class="gallery-current" loading="lazy"></a></div>
@@ -124,50 +111,22 @@
                 <button type="button" data-image="https://miro.medium.com/v2/resize:fit:700/1*r2YZb79vF4NE0rDptXttIA.png" data-caption="Poster describing the computational enzyme engineering workflow and results." aria-pressed="false">Research poster</button>
             </div>
           </div>
-          
-            <div class="project-links"><a class="project-out-link" href="https://medium.com/@tairuzainab/enzymes-and-ai-3b0ed19c44c3" target="_blank" rel="noopener noreferrer">Read Enzymes and AI ↗</a></div>
           </article>
-          <article id="panel-polymer" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-polymer" hidden>
+          <article id="panel-polymer" class="project-panel" role="tabpanel" aria-labelledby="tab-polymer" hidden>
             <div class="project-copy">
               <h3>Polymer Property Prediction with Polymer Representations</h3>
-              <p class="project-lede">An interactive notebook exploring how the way we represent a polymer affects machine learning-based property prediction.</p>
-              <h4>What I explored</h4>
-              <ul class="project-highlights">
-                    <li>Different molecular string representations of polymer repeat units.</li>
-                    <li>How representation choices affect the inputs supplied to ML models.</li>
-                    <li>Comparing property prediction performance using a consistent benchmark.</li>
-              </ul>
-              
-              
+              <p class="project-lede">A benchmark exploring how molecular string representations influence polymer property prediction.</p>
+              <p class="project-result">Compare encodings and ML models in an interactive Colab notebook.</p>
+              <div class="project-links"><a class="project-out-link" href="https://colab.research.google.com/drive/1Dza-WVx2HtzeQ4xs114Tf7iUCJPqHBOA?usp=sharing" target="_blank" rel="noopener noreferrer">Open Colab notebook ↗</a></div>
             </div>
             
-          
-            <aside class="project-outcomes">
-              <h4>What came out of it</h4>
-              <h5>An interactive comparison notebook</h5>
-              <p class="outcome-summary">The notebook brings polymer representations and property-prediction models into one experiment.</p>
-              <div class="outcome-item"><strong>Representation comparison</strong><p>Explore SMILES, P-SMILES and other molecular string encodings for polymer repeat units.</p></div><div class="outcome-item"><strong>Practical benchmark</strong><p>Compare model predictions from different representation choices using a consistent workflow.</p></div>
-            </aside>
-            <div class="project-links"><a class="project-out-link" href="https://colab.research.google.com/drive/1Dza-WVx2HtzeQ4xs114Tf7iUCJPqHBOA?usp=sharing" target="_blank" rel="noopener noreferrer">Open Colab notebook ↗</a></div>
           </article>
-          <article id="panel-food" class="project-panel has-outcomes has-gallery has-interface" role="tabpanel" aria-labelledby="tab-food" hidden>
+          <article id="panel-food" class="project-panel has-gallery has-interface" role="tabpanel" aria-labelledby="tab-food" hidden>
             <div class="project-copy">
               <h3>Let Me Cook</h3>
-              <p class="project-lede">A food discovery tool that started with a simple question: what can I cook with what I already have?</p>
-              <h4>What I built</h4>
-              <ul class="project-highlights">
-                    <li>Ingredient-based recommendations for Nigerian meals.</li>
-                    <li>A recipe collection centred on Nigerian food and ingredients.</li>
-                    <li>An evolving Food Archive to document recipes and culinary knowledge.</li>
-              </ul>
-              
-              
-            <aside class="project-outcomes">
-              <h4>What came out of it</h4>
-              <h5>From a recommender to a food archive</h5>
-              <p class="outcome-summary">The original ingredient-to-recipe project grew into a web-based collection for Nigerian cooking.</p>
-              <div class="outcome-item"><strong>Recipe discovery</strong><p>Find meals based on ingredients already available at home.</p></div><div class="outcome-item"><strong>Nigerian food archive</strong><p>Explore documented recipes and culinary knowledge separately from the recommendation workflow.</p></div>
-            </aside>
+              <p class="project-lede">Find Nigerian meals using ingredients you already have.</p>
+              <p class="project-result">Now expanded into a Nigerian Food Archive.</p>
+              <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/LET-ME-COOK" target="_blank" rel="noopener noreferrer">GitHub ↗</a> <a class="project-out-link" href="https://zeesfoodarchivee.netlify.app/" target="_blank" rel="noopener noreferrer">Food Archive ↗</a></div>
             </div>
             <div class="project-gallery interface-gallery">
               <div class="gallery-image interface-image "><a class="gallery-full" href="assets/food-archive.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size interface screenshot"><img src="assets/food-archive.jpg" alt="The live Nigerian Food Archive website." class="gallery-current" loading="lazy"></a></div>
@@ -177,100 +136,45 @@
                 <button type="button" data-image="assets/food-recommender.jpg" data-caption="The ingredient recommender on the Food Archive website." aria-pressed="false">Ingredient recommender</button>
               </div>
             </div>
-            <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/LET-ME-COOK" target="_blank" rel="noopener noreferrer">GitHub ↗</a> <a class="project-out-link" href="https://zeesfoodarchivee.netlify.app/" target="_blank" rel="noopener noreferrer">Food Archive ↗</a></div>
           </article>
-          <article id="panel-risk" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-risk" hidden>
+          <article id="panel-risk" class="project-panel" role="tabpanel" aria-labelledby="tab-risk" hidden>
             <div class="project-copy">
               <h3>Risk Analyzer</h3>
-              <p class="project-lede">A local language-model tool for reviewing immigration petition drafts before submission.</p>
-              <h4>What I explored</h4>
-              <ul class="project-highlights">
-                    <li>Using an LLM to simulate adjudicator-style feedback on EB-1A petition drafts.</li>
-                    <li>Identifying weaknesses in the evidence or argument presented in a draft.</li>
-                    <li>Providing a structured review to support, rather than replace, professional judgement.</li>
-              </ul>
-              
-              
+              <p class="project-lede">A local Mistral-powered tool for reviewing EB-1A petition drafts.</p>
+              <p class="project-result">Generates structured feedback in a Word report; not legal advice.</p>
+              <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/Risk-Analyzer" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
             </div>
             
-          
-            <aside class="project-outcomes">
-              <h4>What came out of it</h4>
-              <h5>An offline analysis and report pipeline</h5>
-              <p class="outcome-summary">The tool turns a draft into a structured Word report, providing feedback by EB-1A criterion.</p>
-              <div class="outcome-item"><strong>Local processing</strong><p>Mistral runs via Ollama, allowing the analysis to take place on the user’s machine.</p></div><div class="outcome-item"><strong>Actionable output</strong><p>Identifies weak evidence and missing elements, and suggests ways to strengthen the draft. It is not a legal determination.</p></div>
-            </aside>
-            <div class="project-links"><a class="project-out-link" href="https://github.com/zayneeh/Risk-Analyzer" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
           </article>
-          <article id="panel-ulcer" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-ulcer" hidden>
+          <article id="panel-ulcer" class="project-panel" role="tabpanel" aria-labelledby="tab-ulcer" hidden>
             <div class="project-copy">
               <h3>UlcerMate</h3>
-              <p class="project-lede">A personal health tracking application that helps users record information relevant to ulcer management.</p>
-              <h4>What we built</h4>
-              <ul class="project-highlights">
-                    <li>Meal, pain, symptom and medication logging.</li>
-                    <li>A personal health record that brings those observations together.</li>
-                    <li>AI-assisted insights to help users better understand patterns in their records.</li>
-              </ul>
-              
-              
+              <p class="project-lede">A health-tracking prototype combining symptom logs, a chatbot and meal recommendations.</p>
+              <p class="project-result">Flare-up model: 0.968 F1 on augmented, rule-labelled data; not clinically validated.</p>
+              <div class="project-links"><a class="project-out-link" href="https://github.com/Adebesin-Aramide/Ulcer_Management_System" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
             </div>
             
-          
-            <aside class="project-outcomes">
-              <h4>What came out of it</h4>
-              <h5>A combined research application</h5>
-              <p class="outcome-summary">The prototype integrates a retrieval-based chatbot, a random forest flare-up model and a meal recommendation component.</p>
-              <div class="outcome-item"><strong>0.968 test F1</strong><p>Reported by the project on an augmented dataset with rule-derived flare-up labels.</p></div><div class="outcome-item"><strong>0.969 test ROC-AUC</strong><p>Promising prototype evaluation, not evidence of clinically validated performance.</p></div>
-            </aside>
-            <div class="project-links"><a class="project-out-link" href="https://github.com/Adebesin-Aramide/Ulcer_Management_System" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
           </article>
-          <article id="panel-voice" class="project-panel has-outcomes" role="tabpanel" aria-labelledby="tab-voice" hidden>
+          <article id="panel-voice" class="project-panel" role="tabpanel" aria-labelledby="tab-voice" hidden>
             <div class="project-copy">
               <h3>MediVoice</h3>
-              <p class="project-lede">A collaborative healthcare voice assistant exploring how speech technologies can support communication between patients and doctors.</p>
-              <h4>What we explored</h4>
-              <ul class="project-highlights">
-                    <li>Speech-based interaction for healthcare communication.</li>
-                    <li>A voice assistant that aims to make patient-doctor interactions more accessible.</li>
-              </ul>
-              
-              
+              <p class="project-lede">A voice assistant for visually impaired users to interpret drug labels and ask questions.</p>
+              <p class="project-result">Pilot label interpretation: 70.00% OCR–LLM F1 vs 71.56% VLM F1.</p>
+              <div class="project-links"><a class="project-out-link" href="https://github.com/Adebesin-Aramide/Medivoice" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
             </div>
             
-          
-            <aside class="project-outcomes">
-              <h4>What came out of it</h4>
-              <h5>Exploring medication-label interpretation</h5>
-              <p class="outcome-summary">In addition to the voice-assistant concept, the related medication-label pilot compares two AI pipelines.</p>
-              <div class="outcome-item"><strong>70.00% F1</strong><p>OCR followed by a language model, evaluated on a pilot set of 100 labels.</p></div><div class="outcome-item"><strong>71.56% F1</strong><p>Vision-language model on the same pilot comparison. Further validation is needed.</p></div>
-            </aside>
-            <div class="project-links"><a class="project-out-link" href="https://github.com/Adebesin-Aramide/Medivoice" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
           </article>
-          <article id="panel-malaria" class="project-panel has-outcomes has-gallery has-interface" role="tabpanel" aria-labelledby="tab-malaria" hidden>
+          <article id="panel-malaria" class="project-panel has-gallery has-interface" role="tabpanel" aria-labelledby="tab-malaria" hidden>
             <div class="project-copy">
               <h3>Malaria Blood Smear Classifier</h3>
-              <p class="project-lede">A machine learning classifier for differentiating infected and uninfected cells in malaria blood smear images.</p>
-              <h4>What I explored</h4>
-              <ul class="project-highlights">
-                    <li>Binary image classification on blood smear images.</li>
-                    <li>Computer vision as a potential support tool for malaria screening.</li>
-                    <li>An interactive demo that exposes the classifier for exploration.</li>
-              </ul>
-              <p class="project-note">This is a research demonstration, not a clinically validated diagnostic tool.</p>
-              
-            <aside class="project-outcomes">
-              <h4>What came out of it</h4>
-              <h5>An interactive prediction demo</h5>
-              <p class="outcome-summary">The classifier was exposed through a Hugging Face demo for exploring predictions on blood smear images.</p>
-              <div class="outcome-item"><strong>Two output classes</strong><p>Parasitised vs. uninfected images.</p></div><div class="outcome-item"><strong>Usable interface</strong><p>The interactive demonstration lets visitors explore the model without running the code locally.</p></div>
-            </aside>
+              <p class="project-lede">An interactive blood-smear image classifier for parasitised vs. uninfected cells.</p>
+              <p class="project-result">Research demo; not a clinically validated diagnostic tool.</p>
+              <div class="project-links"><a class="project-out-link" href="https://huggingface.co/spaces/Zayneeh/Malaria_Pred" target="_blank" rel="noopener noreferrer">Try the demo ↗</a></div>
             </div>
             <div class="project-gallery interface-gallery">
               <div class="gallery-image interface-image interface-malaria"><a class="gallery-full" href="assets/malaria-predictor.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size interface screenshot"><img src="assets/malaria-predictor.jpg" alt="The live malaria image-upload and prediction interface on Hugging Face." class="gallery-current" loading="lazy"></a></div>
               <p class="gallery-caption" aria-live="polite">The live malaria image-upload and prediction interface on Hugging Face.</p>
             </div>
-            <div class="project-links"><a class="project-out-link" href="https://huggingface.co/spaces/Zayneeh/Malaria_Pred" target="_blank" rel="noopener noreferrer">Try the demo ↗</a></div>
           </article>
           </div>
         </div>
@@ -279,36 +183,32 @@
       <section id="publications" class="section publications-section">
         <h2>Publications</h2>
         <div class="publication-layout">
-          <div class="publication-group">
-            <div class="publication-venue"><span class="venue-main">In preparation</span></div>
-            <div class="publication-items"><article class="paper">
+          <article class="paper" data-tone="rose">
+              <div class="publication-venue"><span class="venue-main">In preparation</span></div>
               <h3>A Review of Methodologies in Polymer Informatics with a Practical Benchmark</h3>
               <p class="paper-authors"><strong>Zainab Tairu</strong>, Amberbir Alemayoh, Ning Wang, Zhixin Pan</p>
-            </article></div>
-          </div>
-          <div class="publication-group">
-            <div class="publication-venue"><span class="venue-main">WiML @ NeurIPS 2026</span><span class="venue-status">Accepted</span></div>
-            <div class="publication-items"><article class="paper">
+            </article>
+          <article class="paper" data-tone="sage">
+              <div class="publication-venue"><span class="venue-main">WiML @ NeurIPS 2026</span><span class="venue-status">Accepted</span></div>
               <h3><a href="https://openreview.net/forum?id=6CI3fGy0ZP" target="_blank" rel="noopener noreferrer">NoiseLens: Evaluating Denoising for Diagnostic Information Preservation in Breast Ultrasound Imaging</a></h3>
               <p class="paper-authors"><strong>Zainab Tairu</strong>, Aramide Adebesin</p>
               <div class="paper-actions"><a href="https://openreview.net/forum?id=6CI3fGy0ZP" target="_blank" rel="noopener noreferrer">OpenReview ↗</a></div>
-            </article><article class="paper">
+            </article>
+          <article class="paper" data-tone="lavender">
+              <div class="publication-venue"><span class="venue-main">WiML @ NeurIPS 2026</span><span class="venue-status">Accepted</span></div>
               <h3><a href="https://openreview.net/forum?id=1onyEscFGp" target="_blank" rel="noopener noreferrer">On the Theoretical Limits of Post-Hoc Explanation Faithfulness</a></h3>
               <p class="paper-authors">Babatunde Ajala Abdulkareem, <strong>Zainab Tairu</strong>, Ayomide Emmanuel Oyedare</p>
               <div class="paper-actions"><a href="https://openreview.net/forum?id=1onyEscFGp" target="_blank" rel="noopener noreferrer">OpenReview ↗</a></div>
-            </article></div>
-          </div>
-          <div class="publication-group">
-            <div class="publication-venue"><span class="venue-main">LoResLM @ EACL 2026</span><span class="venue-status">Published</span></div>
-            <div class="publication-items"><article class="paper">
+            </article>
+          <article class="paper" data-tone="gold">
+              <div class="publication-venue"><span class="venue-main">LoResLM @ EACL 2026</span><span class="venue-status">Published</span></div>
               <h3><a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank" rel="noopener noreferrer">Evaluating Retrieval-Augmented Generation for Medication Question Answering on Nigerian Drug Labels in Yorùbá</a></h3>
               <p class="paper-authors">Aramide Adebesin, <strong>Zainab Tairu</strong></p>
               <div class="paper-actions">
                 <a href="https://aclanthology.org/2026.loreslm-1.8/" target="_blank" rel="noopener noreferrer">Read paper ↗</a>
                 <a href="https://aclanthology.org/2026.loreslm-1.8.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
               </div>
-            </article></div>
-          </div>
+            </article>
         </div>
       </section>
 
@@ -472,6 +372,26 @@
       const tabs = [...selector.querySelectorAll('.project-tab')];
       const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
       const total = tabs.length;
+      const workbench = selector.closest('.project-workbench');
+      const section = selector.closest('.projects-section');
+      const preview = workbench.querySelector('.project-panels');
+      const nav = section.querySelector('.project-nav');
+      let closeTimer;
+      function reveal() {
+        clearTimeout(closeTimer);
+        preview.hidden = false;
+        if (active < 0) updatePanel(indexOf(nearest()));
+        else panels[active].hidden = false;
+      }
+      function dismiss() {
+        clearTimeout(closeTimer);
+        preview.hidden = true;
+        panels.forEach(panel => panel.hidden = true);
+      }
+      function leaveSoon() {
+        clearTimeout(closeTimer);
+        closeTimer = setTimeout(dismiss, 110);
+      }
       const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
       let active = -1, highlighted = null, raf = 0, settleTimer;
       // The real tabs remain keyboard-accessible. Visual copies allow continuous wrapping.
@@ -505,12 +425,14 @@
           const on = i === index;
           tab.setAttribute('aria-selected', String(on));
           tab.tabIndex = on ? 0 : -1;
-          panels[i].hidden = !on;
+          panels[i].hidden = preview.hidden || !on;
         });
       }
       function paint() {
         raf = 0;
-        const card = nearest();
+        highlightCard(nearest());
+      }
+      function highlightCard(card) {
         if (card !== highlighted) {
           if (highlighted) highlighted.classList.remove('is-highlighted');
           highlighted = card;
@@ -535,6 +457,7 @@
         }
       }
       function selectProject(index, useFocus = false) {
+        reveal();
         index = (index + total) % total;
         const candidate = nearest(cards.filter(card => indexOf(card) === index));
         if (useFocus) tabs[index].focus({preventScroll:true});
@@ -546,10 +469,43 @@
         clearTimeout(settleTimer);
         settleTimer = setTimeout(settle, 120);
       }, {passive:true});
+      [workbench, nav].forEach(region => {
+        region.addEventListener('pointerenter', e => {
+          if (e.pointerType !== 'touch') reveal();
+        });
+        region.addEventListener('pointerleave', e => {
+          if (e.pointerType !== 'touch') leaveSoon();
+        });
+      });
+      selector.addEventListener('pointerover', e => {
+        if (e.pointerType === 'touch') return;
+        const card = e.target.closest('.project-tab');
+        if (card) { reveal(); highlightCard(card); }
+      });
+      selector.addEventListener('pointerdown', reveal);
+      section.addEventListener('focusin', e => {
+        if (e.target.matches(':focus-visible')) reveal();
+      });
+      section.addEventListener('focusout', e => {
+        if (e.relatedTarget && !section.contains(e.relatedTarget) && !workbench.matches(':hover') && !nav.matches(':hover')) dismiss();
+      });
+      document.addEventListener('pointerdown', e => {
+        if (!section.contains(e.target)) dismiss();
+      });
+      section.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && !preview.hidden) {
+          dismiss();
+          tabs[Math.max(0, active)].focus({preventScroll:true});
+          dismiss();
+        }
+      });
+      preview.querySelector('.project-dismiss').addEventListener('click', dismiss);
       selector.addEventListener('click', e => {
+        reveal();
         const card = e.target.closest('.project-tab');
         if (!card) return;
         if (card.classList.contains('project-copy-tab')) e.preventDefault();
+        updatePanel(indexOf(card));
         centerOn(card);
       });
       tabs.forEach(tab => tab.addEventListener('keydown', e => {
